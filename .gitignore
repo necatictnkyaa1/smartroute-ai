@@ -1,0 +1,25 @@
+# Sanal ortam
+.venv/
+__pycache__/
+*.pyc
+
+# Buyuk model dosyasi
+outputs/rf_model.pkl
+
+# Gorsel ciktilar (pipeline calisinca olusur)
+outputs/faz*.png
+outputs/proximity_pairs.csv
+outputs/optimal_params.json
+
+# Buyuk CSV dosyalari (veri seti - GitHub'a sigmiyor)
+data/Customer_Order.csv
+data/Picking_Wave.csv
+data/Class_Based_Storage.csv
+data/Dedicated_Storage.csv
+data/Hybrid_Storage.csv
+data/Random_Storage.csv
+
+# Gereksiz
+uv.lock
+*.zip
+.idea/
